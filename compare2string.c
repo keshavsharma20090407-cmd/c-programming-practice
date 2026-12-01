@@ -1,0 +1,12 @@
+#include <stdio.h>
+#include <string.h>
+
+int main() {
+    char a[50], b[50];
+    scanf("%s %s", a, b);
+    if (strcmp(a, b) == 0)
+        printf("Equal\n");
+    else
+        printf("Not equal\n");
+    return 0;
+}

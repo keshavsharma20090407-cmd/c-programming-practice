@@ -1,0 +1,10 @@
+#include <stdio.h>
+#include <string.h>
+
+int main() {
+    char a[50], b[50];
+    scanf("%s", a);
+    strcpy(b, a);
+    printf("Copied: %s\n", b);
+    return 0;
+}
